@@ -94,6 +94,21 @@ ELF until you build `config.toml` in Ghidra. `run_gc.sh` only copies an
 extracted `main.dol` into a local dtk directory. Splits, symbols, and matching
 C are manual.
 
+## Dumps in Drive
+
+Folder `freaky flyers`, listed 2026-12-03. These were not downloaded. The Drive
+connector refuses files over 128 MiB, and these are disc images.
+
+| File | Bytes | What it is |
+| --- | --- | --- |
+| `Freaky Flyers (ps2).iso` | 3496771584 | PS2 DVD. This byte size is the USA retail disc, serial `SLUS-20284`. One disc. The printed label still says "Disc 1". |
+| `Freaky Flyers (USA) (Disc 1).rvz` | 1347373832 | Dolphin RVZ of GameCube disc 1 (`DOL-GFFE-0-USA`), not an `.rbz`. |
+| `Freaky Flyers (USA) (Disc 2).rvz` | 1346920480 | Dolphin RVZ of GameCube disc 2 (`DOL-GFFE-1-USA`). The GameCube release is the two-disc version. |
+
+No Xbox image is in the folder. `dtk-template` needs an extracted `main.dol`
+from each RVZ. `ps2recomp` needs the `SLUS_202.84` ELF, not the ISO. Neither
+executable was uploaded, and none of these discs belong in git.
+
 ## Identify a dump
 
 ```bash
